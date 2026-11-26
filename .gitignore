@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+
+# Node.js
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Java
+target/
+*.class
+*.jar
+*.war
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/settings.json
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Local database and backups
+data/
+backups/
+
+# OS temporary files
+*.swp
+*.swo
